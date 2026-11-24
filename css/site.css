@@ -270,3 +270,9 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
 @media (prefers-color-scheme: dark) {
   .btn:hover, .form-page button:hover { background: var(--paper); border-color: var(--paper); color: var(--ink); }
 }
+
+/* 44 px tap targets (checklist C01) */
+.skip { display: inline-flex; align-items: center; min-height: 44px; }
+.nav-links a, .footer-links a, .form-page .back { display: inline-flex; align-items: center; min-height: 44px; }
+/* Measure: 65 to 75 characters a line (checklist D04) */
+main p, .hero-sub, .section-sub { max-width: 58ch; }
