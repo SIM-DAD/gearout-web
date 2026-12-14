@@ -12,6 +12,7 @@ The GearOut product site: plain HTML and CSS, no framework, no build step, publi
 | `beta/index.html` | The early-access request form, posting to the shared SIM DAD beta worker with `product=gearout` (noindex) |
 | `eula.html` | License terms, a summary; the full agreements are sent with every quote |
 | `privacy.html` | What the site collects, what the form does with an address, where an installation's data goes |
+| `requirements/index.html` | System requirements (server, desk, labels, phones, sign-in, rosters), linked from the survey email; source `marketing/system-requirements-2026-10-24/SPECS-TABLE.md` |
 
 Shared: `css/site.css` (palette and measured contrast ratios in the header comment),
 `img/logo.svg`, `img/social-share.png`.
